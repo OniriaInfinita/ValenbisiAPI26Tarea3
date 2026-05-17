@@ -1,0 +1,45 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>es.gva.edu.iesjuandegaray.bicis</groupId>
+  <artifactId>ValenciaAPI26T3</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+   <dependencies>
+<!--  Apache HttpClient  -->
+<dependency>
+<groupId>org.apache.httpcomponents</groupId>
+<artifactId>httpclient</artifactId>
+<version>4.5.14</version>
+</dependency>
+<!--  JSON  -->
+<dependency>
+<groupId>org.json</groupId>
+<artifactId>json</artifactId>
+<version>20240303</version>
+</dependency>
+<!--  Proj4J  -->
+<dependency>
+<groupId>org.locationtech.proj4j</groupId>
+<artifactId>proj4j</artifactId>
+<version>1.2.3</version>
+</dependency>
+<!--  mySQL  -->
+<dependency> 
+<groupId>com.mysql</groupId> 
+<artifactId>mysql-connector-j</artifactId> 
+<version>9.2.0</version>
+ </dependency>
+</dependencies>
+<!--  BUILD  -->
+ <build>
+ <plugins>
+ <plugin>
+ <groupId>org.codehaus.mojo</groupId>
+ <artifactId>exec-maven-plugin</artifactId>
+ <version>3.6.3</version>
+ <configuration>
+ <mainClass>es.gva.edu.iesjuandegaray.bicis.ConexionBDD</mainClass>
+ </configuration>
+ </plugin>
+ </plugins>
+ </build>
+</project>
